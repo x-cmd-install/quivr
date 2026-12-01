@@ -14,15 +14,15 @@ x install quivr
 
 ## Code insight
 
-Total: **481,182** lines of code across **2145** files in the top 5 languages.
+Total: **513,515** lines of code across **2221** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 260,688 | 25,848 | 21,217 | 1102 |
-| Python | 70,712 | 1,875 | 8,238 | 336 |
-| Json | 67,337 | 0 | 3 | 544 |
-| Yaml | 24,854 | 206 | 9 | 128 |
-| JavaScript | 16,349 | 1,208 | 636 | 35 |
+| Go | 280,545 | 28,682 | 22,473 | 1160 |
+| Python | 80,366 | 2,192 | 9,421 | 346 |
+| Json | 68,446 | 0 | 3 | 550 |
+| Yaml | 25,456 | 214 | 9 | 130 |
+| JavaScript | 17,380 | 1,280 | 686 | 35 |
 
 ## Source
 
@@ -32,60 +32,60 @@ Total: **481,182** lines of code across **2145** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2.10.0` (2026-11-30)
-- **Last commit**: 2026-11-30
+- **Latest**: `v2.15.1` (2026-12-01)
+- **Last commit**: 2026-12-01
 - **Assets in release**: 27
 
 ## Popularity
 
-- **Stars**: 39,665 · **Forks**: 3,729 · **Open issues**: 1,551 · **Contributors**: 116
+- **Stars**: 39,664 · **Forks**: 3,728 · **Open issues**: 1,552 · **Contributors**: 116
 
 ## Totals (cumulative)
 
-- **Releases**: 382 · **Merged PRs**: 2235 · **Open PRs**: 9 · **Closed issues**: 1540 · **Open issues**: 11 · **Commits**: 3053
+- **Releases**: 392 · **Merged PRs**: 2296 · **Open PRs**: 11 · **Closed issues**: 1540 · **Open issues**: 12 · **Commits**: 3114
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 18 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 28 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-01 | 28 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-03 | 28 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-05 | 28 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-10 | 36 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-01 | 28 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 38 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-02 | 38 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-04 | 38 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-06 | 38 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-11 | 45 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [CHANGELOG.md](https://github.com/QuivrHQ/quivr/releases/download/v2.10.0/CHANGELOG.md) | 73.6 KiB | `other` |
-| [images.txt](https://github.com/QuivrHQ/quivr/releases/download/v2.10.0/images.txt) | 2.8 KiB | `other` |
-| [quivr-compose-2.10.0.tar.gz](https://github.com/QuivrHQ/quivr/releases/download/v2.10.0/quivr-compose-2.10.0.tar.gz) | 16.6 KiB | `native/unknown` |
-| [quivr-core.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.10.0/quivr-core.spdx.json) | 3.1 MiB | `other` |
-| [quivr-cpu-embeddings.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.10.0/quivr-cpu-embeddings.spdx.json) | 2.7 MiB | `other` |
-| [quivr-plugin-alerts.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.10.0/quivr-plugin-alerts.spdx.json) | 2.6 MiB | `other` |
-| [quivr-plugin-connector.m365_mail.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.10.0/quivr-plugin-connector.m365_mail.spdx.json) | 26.9 KiB | `other` |
-| [quivr-plugin-connector.object_storage_archive.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.10.0/quivr-plugin-connector.object_storage_archive.spdx.json) | 47.9 KiB | `other` |
-| [quivr-plugin-connector.object_storage_prefix.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.10.0/quivr-plugin-connector.object_storage_prefix.spdx.json) | 47.8 KiB | `other` |
-| [quivr-plugin-connector.rss.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.10.0/quivr-plugin-connector.rss.spdx.json) | 28.9 KiB | `other` |
-| [quivr-plugin-connector.x_list.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.10.0/quivr-plugin-connector.x_list.spdx.json) | 25.1 KiB | `other` |
-| [quivr-plugin-core.ingest.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.10.0/quivr-plugin-core.ingest.spdx.json) | 2.6 MiB | `other` |
-| [quivr-plugin-core.retrieve.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.10.0/quivr-plugin-core.retrieve.spdx.json) | 25.3 KiB | `other` |
-| [quivr-plugin-crossmodal.image.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.10.0/quivr-plugin-crossmodal.image.spdx.json) | 25.4 KiB | `other` |
-| [quivr-plugin-http.rerank.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.10.0/quivr-plugin-http.rerank.spdx.json) | 25.2 KiB | `other` |
-| [quivr-plugin-image-metadata.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.10.0/quivr-plugin-image-metadata.spdx.json) | 26.8 KiB | `other` |
-| [quivr-plugin-jev.rerank.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.10.0/quivr-plugin-jev.rerank.spdx.json) | 2.7 MiB | `other` |
-| [quivr-plugin-newsml-g2.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.10.0/quivr-plugin-newsml-g2.spdx.json) | 2.6 MiB | `other` |
-| [quivr-plugin-newsroom.retrieve.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.10.0/quivr-plugin-newsroom.retrieve.spdx.json) | 25.4 KiB | `other` |
-| [quivr-plugin-pdf-text.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.10.0/quivr-plugin-pdf-text.spdx.json) | 2.7 MiB | `other` |
-| [quivr-plugin-push-source.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.10.0/quivr-plugin-push-source.spdx.json) | 2.6 MiB | `other` |
-| [quivr-plugin-text.embed.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.10.0/quivr-plugin-text.embed.spdx.json) | 2.6 MiB | `other` |
-| [quivr-postgres.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.10.0/quivr-postgres.spdx.json) | 744.4 KiB | `other` |
-| [quivr-seaweed.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.10.0/quivr-seaweed.spdx.json) | 525.6 KiB | `other` |
-| [quivr-tei.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.10.0/quivr-tei.spdx.json) | 2.7 MiB | `other` |
-| [quivr-web.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.10.0/quivr-web.spdx.json) | 2.8 MiB | `other` |
-| [quivr.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.10.0/quivr.spdx.json) | 114.1 KiB | `other` |
+| [CHANGELOG.md](https://github.com/QuivrHQ/quivr/releases/download/v2.15.1/CHANGELOG.md) | 87.9 KiB | `other` |
+| [images.txt](https://github.com/QuivrHQ/quivr/releases/download/v2.15.1/images.txt) | 2.8 KiB | `other` |
+| [quivr-compose-2.15.1.tar.gz](https://github.com/QuivrHQ/quivr/releases/download/v2.15.1/quivr-compose-2.15.1.tar.gz) | 16.6 KiB | `native/unknown` |
+| [quivr-core.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.15.1/quivr-core.spdx.json) | 3.1 MiB | `other` |
+| [quivr-cpu-embeddings.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.15.1/quivr-cpu-embeddings.spdx.json) | 2.7 MiB | `other` |
+| [quivr-plugin-alerts.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.15.1/quivr-plugin-alerts.spdx.json) | 2.6 MiB | `other` |
+| [quivr-plugin-connector.m365_mail.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.15.1/quivr-plugin-connector.m365_mail.spdx.json) | 26.9 KiB | `other` |
+| [quivr-plugin-connector.object_storage_archive.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.15.1/quivr-plugin-connector.object_storage_archive.spdx.json) | 47.9 KiB | `other` |
+| [quivr-plugin-connector.object_storage_prefix.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.15.1/quivr-plugin-connector.object_storage_prefix.spdx.json) | 47.8 KiB | `other` |
+| [quivr-plugin-connector.rss.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.15.1/quivr-plugin-connector.rss.spdx.json) | 28.9 KiB | `other` |
+| [quivr-plugin-connector.x_list.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.15.1/quivr-plugin-connector.x_list.spdx.json) | 25.1 KiB | `other` |
+| [quivr-plugin-core.ingest.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.15.1/quivr-plugin-core.ingest.spdx.json) | 2.6 MiB | `other` |
+| [quivr-plugin-core.retrieve.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.15.1/quivr-plugin-core.retrieve.spdx.json) | 25.3 KiB | `other` |
+| [quivr-plugin-crossmodal.image.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.15.1/quivr-plugin-crossmodal.image.spdx.json) | 25.4 KiB | `other` |
+| [quivr-plugin-http.rerank.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.15.1/quivr-plugin-http.rerank.spdx.json) | 25.2 KiB | `other` |
+| [quivr-plugin-image-metadata.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.15.1/quivr-plugin-image-metadata.spdx.json) | 26.8 KiB | `other` |
+| [quivr-plugin-jev.rerank.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.15.1/quivr-plugin-jev.rerank.spdx.json) | 2.7 MiB | `other` |
+| [quivr-plugin-multimodal.embed.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.15.1/quivr-plugin-multimodal.embed.spdx.json) | 2.6 MiB | `other` |
+| [quivr-plugin-newsml-g2.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.15.1/quivr-plugin-newsml-g2.spdx.json) | 2.6 MiB | `other` |
+| [quivr-plugin-newsroom.retrieve.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.15.1/quivr-plugin-newsroom.retrieve.spdx.json) | 25.4 KiB | `other` |
+| [quivr-plugin-pdf-text.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.15.1/quivr-plugin-pdf-text.spdx.json) | 2.7 MiB | `other` |
+| [quivr-plugin-push-source.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.15.1/quivr-plugin-push-source.spdx.json) | 2.6 MiB | `other` |
+| [quivr-postgres.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.15.1/quivr-postgres.spdx.json) | 744.4 KiB | `other` |
+| [quivr-seaweed.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.15.1/quivr-seaweed.spdx.json) | 525.6 KiB | `other` |
+| [quivr-tei.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.15.1/quivr-tei.spdx.json) | 2.7 MiB | `other` |
+| [quivr-web.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.15.1/quivr-web.spdx.json) | 2.8 MiB | `other` |
+| [quivr.spdx.json](https://github.com/QuivrHQ/quivr/releases/download/v2.15.1/quivr.spdx.json) | 114.1 KiB | `other` |
 
 ## Improve this data
 
@@ -96,4 +96,4 @@ Install metadata for quivr lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T07:50:00Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T15:43:51Z._
