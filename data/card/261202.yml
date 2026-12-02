@@ -1,0 +1,201 @@
+about:
+  description: "An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for formats, models and business rules."
+  license: MIT
+  homepage: https://www.thevibecompany.co/en/portfolio/quivr
+  head: 9784aab
+  archived: false
+  latestVersion: "v2.19.1"
+  latestRelease: "v2.19.1"
+  latestPrerelease: "v2.0.0-alpha.7"
+  collectedAt: 2026-12-02T21:17:45Z
+timeline:
+  created: 2023-05-12
+  lastCommit: 2026-12-02
+  lastVersion: 2026-12-02
+  lastRelease: 2026-12-02
+  lastPrerelease: 2026-10-14
+popularity:
+  star: 39665
+  watcher: 276
+  fork: 3724
+  release: 398
+  contributor: 116
+  pullRequest: 2631
+  issue: 1553
+language:
+  Go: 11387700
+  Python: 5162590
+  TypeScript: 1106243
+  JavaScript: 787976
+  MDX: 592410
+  CSS: 237654
+  Shell: 89519
+  Dockerfile: 33006
+  Go Template: 26256
+  PLpgSQL: 24538
+  Makefile: 7510
+  HTML: 519
+totalBytes: 19455921
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 34
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last60d:
+    since: 2026-10-03
+    release: 44
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last90d:
+    since: 2026-09-03
+    release: 44
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last180d:
+    since: 2026-06-05
+    release: 44
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last360d:
+    since: 2025-12-07
+    release: 44
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last720d:
+    since: 2024-12-12
+    release: 51
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+total:
+  release: 398
+  mergedPR: 2334
+  openPR: 9
+  closedIssue: 1541
+  openIssue: 12
+  commit: 3152
+---
+path: /home/runner/.x-repo/github.com/QuivrHQ/quivr
+collectedAt: 2026-12-02T21:18:11Z
+loc:
+  Go:
+    code: 283218
+    comments: 28780
+    blanks: 22657
+    files: 1175
+  Python:
+    code: 82207
+    comments: 2200
+    blanks: 9742
+    files: 386
+  Json:
+    code: 71680
+    comments: 0
+    blanks: 3
+    files: 552
+  Yaml:
+    code: 25486
+    comments: 214
+    blanks: 9
+    files: 130
+  JavaScript:
+    code: 17400
+    comments: 1281
+    blanks: 686
+    files: 35
+  Tsx:
+    code: 14890
+    comments: 881
+    blanks: 450
+    files: 53
+  TypeScript:
+    code: 11207
+    comments: 1299
+    blanks: 826
+    files: 79
+  Css:
+    code: 11065
+    comments: 286
+    blanks: 130
+    files: 9
+  Sql:
+    code: 1815
+    comments: 527
+    blanks: 64
+    files: 107
+  Sh:
+    code: 665
+    comments: 106
+    blanks: 38
+    files: 12
+  Xml:
+    code: 660
+    comments: 0
+    blanks: 0
+    files: 9
+  Dockerfile:
+    code: 495
+    comments: 55
+    blanks: 38
+    files: 10
+  Toml:
+    code: 476
+    comments: 68
+    blanks: 62
+    files: 14
+  Svg:
+    code: 142
+    comments: 0
+    blanks: 0
+    files: 3
+  Makefile:
+    code: 101
+    comments: 39
+    blanks: 2
+    files: 1
+  Jsx:
+    code: 63
+    comments: 0
+    blanks: 1
+    files: 1
+  Html:
+    code: 15
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 37193
+    blanks: 6356
+    files: 144
+  Text:
+    code: 0
+    comments: 600
+    blanks: 42
+    files: 59
+total:
+  code: 528152
+  comments: 73560
+  blanks: 41138
+  files: 2780
+---
+
+---

@@ -2,134 +2,134 @@ about:
   description: "An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for formats, models and business rules."
   license: MIT
   homepage: https://www.thevibecompany.co/en/portfolio/quivr
-  head: 75c8c68
+  head: 9784aab
   archived: false
-  latestVersion: "v2.15.1"
-  latestRelease: "v2.15.1"
+  latestVersion: "v2.19.1"
+  latestRelease: "v2.19.1"
   latestPrerelease: "v2.0.0-alpha.7"
-  collectedAt: 2026-12-01T15:43:34Z
+  collectedAt: 2026-12-02T21:17:45Z
 timeline:
   created: 2023-05-12
-  lastCommit: 2026-12-01
-  lastVersion: 2026-12-01
-  lastRelease: 2026-12-01
+  lastCommit: 2026-12-02
+  lastVersion: 2026-12-02
+  lastRelease: 2026-12-02
   lastPrerelease: 2026-10-14
 popularity:
-  star: 39664
+  star: 39665
   watcher: 276
-  fork: 3728
-  release: 392
+  fork: 3724
+  release: 398
   contributor: 116
-  pullRequest: 2592
-  issue: 1552
+  pullRequest: 2631
+  issue: 1553
 language:
-  Go: 11276626
-  Python: 4815974
-  TypeScript: 1103287
-  MDX: 803615
-  JavaScript: 773109
+  Go: 11387700
+  Python: 5162590
+  TypeScript: 1106243
+  JavaScript: 787976
+  MDX: 592410
   CSS: 237654
-  Shell: 89426
-  Dockerfile: 32508
+  Shell: 89519
+  Dockerfile: 33006
   Go Template: 26256
   PLpgSQL: 24538
-  Makefile: 7279
+  Makefile: 7510
   HTML: 519
-totalBytes: 19190791
+totalBytes: 19455921
 recent:
   last30d:
-    since: 2026-11-01
-    release: 28
+    since: 2026-11-02
+    release: 34
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-10-02
-    release: 38
+    since: 2026-10-03
+    release: 44
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-09-02
-    release: 38
+    since: 2026-09-03
+    release: 44
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-06-04
-    release: 38
+    since: 2026-06-05
+    release: 44
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
     commit: 0
   last360d:
-    since: 2025-12-06
-    release: 38
+    since: 2025-12-07
+    release: 44
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
     commit: 0
   last720d:
-    since: 2024-12-11
-    release: 45
+    since: 2024-12-12
+    release: 51
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
     commit: 0
 total:
-  release: 392
-  mergedPR: 2296
-  openPR: 11
-  closedIssue: 1540
+  release: 398
+  mergedPR: 2334
+  openPR: 9
+  closedIssue: 1541
   openIssue: 12
-  commit: 3114
+  commit: 3152
 ---
 path: /home/runner/.x-repo/github.com/QuivrHQ/quivr
-collectedAt: 2026-12-01T15:43:45Z
+collectedAt: 2026-12-02T21:18:11Z
 loc:
   Go:
-    code: 280545
-    comments: 28682
-    blanks: 22473
-    files: 1160
+    code: 283218
+    comments: 28780
+    blanks: 22657
+    files: 1175
   Python:
-    code: 80366
-    comments: 2192
-    blanks: 9421
-    files: 346
+    code: 82207
+    comments: 2200
+    blanks: 9742
+    files: 386
   Json:
-    code: 68446
+    code: 71680
     comments: 0
     blanks: 3
-    files: 550
+    files: 552
   Yaml:
-    code: 25456
+    code: 25486
     comments: 214
     blanks: 9
     files: 130
   JavaScript:
-    code: 17380
-    comments: 1280
+    code: 17400
+    comments: 1281
     blanks: 686
     files: 35
   Tsx:
-    code: 14877
+    code: 14890
     comments: 881
     blanks: 450
     files: 53
   TypeScript:
-    code: 11164
-    comments: 1298
-    blanks: 825
+    code: 11207
+    comments: 1299
+    blanks: 826
     files: 79
   Css:
     code: 11065
@@ -141,35 +141,40 @@ loc:
     comments: 527
     blanks: 64
     files: 107
+  Sh:
+    code: 665
+    comments: 106
+    blanks: 38
+    files: 12
   Xml:
     code: 660
     comments: 0
     blanks: 0
     files: 9
-  Sh:
-    code: 658
-    comments: 105
-    blanks: 37
-    files: 12
   Dockerfile:
-    code: 490
-    comments: 53
-    blanks: 37
+    code: 495
+    comments: 55
+    blanks: 38
     files: 10
   Toml:
-    code: 340
-    comments: 65
-    blanks: 48
-    files: 13
+    code: 476
+    comments: 68
+    blanks: 62
+    files: 14
   Svg:
     code: 142
     comments: 0
     blanks: 0
     files: 3
   Makefile:
-    code: 96
-    comments: 38
+    code: 101
+    comments: 39
     blanks: 2
+    files: 1
+  Jsx:
+    code: 63
+    comments: 0
+    blanks: 1
     files: 1
   Html:
     code: 15
@@ -178,20 +183,20 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 37110
-    blanks: 6296
-    files: 142
+    comments: 37193
+    blanks: 6356
+    files: 144
   Text:
     code: 0
-    comments: 553
-    blanks: 29
-    files: 25
+    comments: 600
+    blanks: 42
+    files: 59
 total:
-  code: 520081
-  comments: 73315
-  blanks: 40542
-  files: 2685
+  code: 528152
+  comments: 73560
+  blanks: 41138
+  files: 2780
 ---
 
 ---
-{"id":464704563,"author":{"login":"StanGirard","id":19614572,"node_id":"MDQ6VXNlcjE5NjE0NTcy","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOJibVLc4bstQz","tag_name":"v2.15.1","target_commitish":"75c8c6849b0ee8bc530f1bd1cee9cb423cc94cba","name":"v2.15.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-01T11:56:02Z","updated_at":"2026-12-01T12:20:42Z","published_at":"2026-12-01T11:56:23Z","assets":[{"id":817302390,"node_id":"RA_kwDOJibVLc4wtwt2","name":"CHANGELOG.md","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/markdown; charset=utf-8","state":"uploaded","size":90040,"digest":"sha256:ccfd0d35fc2145a449daf8fd7be7add941bd7683397c2df3bca9e7df49bb8008","download_count":1,"created_at":"2026-12-01T12:20:42Z","updated_at":"2026-12-01T12:20:42Z"},{"id":817302292,"node_id":"RA_kwDOJibVLc4wtwsU","name":"images.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":2906,"digest":"sha256:5aa897c10b4e1952acbd01b4643f5ebe66784a2336a7d5a8ce03cbc8dd5cd0e6","download_count":1,"created_at":"2026-12-01T12:20:40Z","updated_at":"2026-12-01T12:20:40Z"},{"id":817301841,"node_id":"RA_kwDOJibVLc4wtwlR","name":"quivr-compose-2.15.1.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":17003,"digest":"sha256:38fd4f6c2af2eb72058fe600d2f92f33972a9b0c86e5398584df3983853e4e06","download_count":1,"created_at":"2026-12-01T12:20:31Z","updated_at":"2026-12-01T12:20:31Z"},{"id":817302068,"node_id":"RA_kwDOJibVLc4wtwo0","name":"quivr-core.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":3212620,"digest":"sha256:c6d9cbda014245948078818a38d9e609ccfa44e60afa96e30ae2bb1a34c31f27","download_count":1,"created_at":"2026-12-01T12:20:36Z","updated_at":"2026-12-01T12:20:36Z"},{"id":817302078,"node_id":"RA_kwDOJibVLc4wtwo-","name":"quivr-cpu-embeddings.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":2783053,"digest":"sha256:11a62cdd57c982a6170408635b9ce5bbe9508c3ac4d48accb260c3073229dddf","download_count":1,"created_at":"2026-12-01T12:20:36Z","updated_at":"2026-12-01T12:20:36Z"},{"id":817302069,"node_id":"RA_kwDOJibVLc4wtwo1","name":"quivr-plugin-alerts.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":2762705,"digest":"sha256:2b284412f0dec83513ab8a72e8b307705d6e8113bc6b44906b5985efb5853866","download_count":1,"created_at":"2026-12-01T12:20:36Z","updated_at":"2026-12-01T12:20:36Z"},{"id":817302079,"node_id":"RA_kwDOJibVLc4wtwo_","name":"quivr-plugin-connector.m365_mail.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":27495,"digest":"sha256:b5c3954823dc45389ffc7876cbbe480b514a95d6c76fab1376039711b36e39ad","download_count":1,"created_at":"2026-12-01T12:20:36Z","updated_at":"2026-12-01T12:20:36Z"},{"id":817302074,"node_id":"RA_kwDOJibVLc4wtwo6","name":"quivr-plugin-connector.object_storage_archive.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":49019,"digest":"sha256:a95eebfd1ab47c7ba99410aecd9f1edd539c0709ea3960177b74c9e8ce70dbf8","download_count":1,"created_at":"2026-12-01T12:20:36Z","updated_at":"2026-12-01T12:20:36Z"},{"id":817302090,"node_id":"RA_kwDOJibVLc4wtwpK","name":"quivr-plugin-connector.object_storage_prefix.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":48947,"digest":"sha256:72c0fe13c75bf013a27c981909d82c193f4a85aa5b725b0860a04084fdd0ede5","download_count":1,"created_at":"2026-12-01T12:20:36Z","updated_at":"2026-12-01T12:20:37Z"},{"id":817302095,"node_id":"RA_kwDOJibVLc4wtwpP","name":"quivr-plugin-connector.rss.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":29563,"digest":"sha256:d43a8f0ba000d85abf02eb30cd1cdbe993c3213e3b301852b550a4b5aa5356c9","download_count":1,"created_at":"2026-12-01T12:20:36Z","updated_at":"2026-12-01T12:20:37Z"},{"id":817302096,"node_id":"RA_kwDOJibVLc4wtwpQ","name":"quivr-plugin-connector.x_list.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":25731,"digest":"sha256:fd4316b068aa2e45be420a13456937283c48fd1797a1eef5a5b9799fd54e54eb","download_count":1,"created_at":"2026-12-01T12:20:36Z","updated_at":"2026-12-01T12:20:37Z"},{"id":817302097,"node_id":"RA_kwDOJibVLc4wtwpR","name":"quivr-plugin-core.ingest.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":2705487,"digest":"sha256:155578abe9a355ce4495c0b6c363d553b61c6b722f4a439d419961bc1a6794a2","download_count":1,"created_at":"2026-12-01T12:20:36Z","updated_at":"2026-12-01T12:20:37Z"},{"id":817302118,"node_id":"RA_kwDOJibVLc4wtwpm","name":"quivr-plugin-core.retrieve.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":25867,"digest":"sha256:fd47309bd7cbe7cd80478d082a202af65025ba37eab197c0bae92a1331890047","download_count":1,"created_at":"2026-12-01T12:20:37Z","updated_at":"2026-12-01T12:20:37Z"},{"id":817302126,"node_id":"RA_kwDOJibVLc4wtwpu","name":"quivr-plugin-crossmodal.image.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":26011,"digest":"sha256:5989cbe3645fb26802aefe1c392af390c130efe50529c9defb62cd9a6cbe0ce7","download_count":1,"created_at":"2026-12-01T12:20:37Z","updated_at":"2026-12-01T12:20:37Z"},{"id":817302129,"node_id":"RA_kwDOJibVLc4wtwpx","name":"quivr-plugin-http.rerank.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":25771,"digest":"sha256:d615522db82f654f25bd4ebbae33e501d22640bff9c3b647c442efb22e8ddaac","download_count":1,"created_at":"2026-12-01T12:20:37Z","updated_at":"2026-12-01T12:20:37Z"},{"id":817302131,"node_id":"RA_kwDOJibVLc4wtwpz","name":"quivr-plugin-image-metadata.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":27416,"digest":"sha256:e189675d8e8aa5c81e29109edd386811247cb83c6177fd205333705fbd4b5d41","download_count":1,"created_at":"2026-12-01T12:20:37Z","updated_at":"2026-12-01T12:20:37Z"},{"id":817302138,"node_id":"RA_kwDOJibVLc4wtwp6","name":"quivr-plugin-jev.rerank.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":2847085,"digest":"sha256:b936e29dce736be889e8d95949877424a40680e176b40c5fc770203f11f4c49b","download_count":1,"created_at":"2026-12-01T12:20:37Z","updated_at":"2026-12-01T12:20:38Z"},{"id":817302149,"node_id":"RA_kwDOJibVLc4wtwqF","name":"quivr-plugin-multimodal.embed.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":2707697,"digest":"sha256:a1956a6b1113f19d690ebbf3c4d49f6c899df01d1269a9c86cf9da3e8aff7c91","download_count":1,"created_at":"2026-12-01T12:20:37Z","updated_at":"2026-12-01T12:20:38Z"},{"id":817302156,"node_id":"RA_kwDOJibVLc4wtwqM","name":"quivr-plugin-newsml-g2.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":2771013,"digest":"sha256:78d5783dc9a3bf7307e1b4b802f365657e1d297eb4fb4af23ff64720fdc4b22b","download_count":1,"created_at":"2026-12-01T12:20:38Z","updated_at":"2026-12-01T12:20:38Z"},{"id":817302161,"node_id":"RA_kwDOJibVLc4wtwqR","name":"quivr-plugin-newsroom.retrieve.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":26059,"digest":"sha256:10842171f7f64723fca980bb7e4d37b5d5e3b46afbd60fdd9f626347ede4bc5a","download_count":1,"created_at":"2026-12-01T12:20:38Z","updated_at":"2026-12-01T12:20:38Z"},{"id":817302176,"node_id":"RA_kwDOJibVLc4wtwqg","name":"quivr-plugin-pdf-text.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":2784104,"digest":"sha256:941bd0d5e81f16ace0a25280fe5f72751e057783bf5fb2eaa151558b97998e18","download_count":1,"created_at":"2026-12-01T12:20:38Z","updated_at":"2026-12-01T12:20:38Z"},{"id":817302189,"node_id":"RA_kwDOJibVLc4wtwqt","name":"quivr-plugin-push-source.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":2763242,"digest":"sha256:7ac1be151e8947c61681a2bfa44975b3ad6663fe4e2e4649edafb6ff6d0ced07","download_count":1,"created_at":"2026-12-01T12:20:38Z","updated_at":"2026-12-01T12:20:39Z"},{"id":817302192,"node_id":"RA_kwDOJibVLc4wtwqw","name":"quivr-postgres.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":762217,"digest":"sha256:1c6f2017fbdc10933259159208cd2cadab27fde79779addc4171764a3479102a","download_count":1,"created_at":"2026-12-01T12:20:38Z","updated_at":"2026-12-01T12:20:39Z"},{"id":817302197,"node_id":"RA_kwDOJibVLc4wtwq1","name":"quivr-seaweed.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":538242,"digest":"sha256:5471daf5e0b216d9060d24a78c04abb7ebdb1c50532a0c89cd323e9f749c07b9","download_count":1,"created_at":"2026-12-01T12:20:38Z","updated_at":"2026-12-01T12:20:39Z"},{"id":817302199,"node_id":"RA_kwDOJibVLc4wtwq3","name":"quivr-tei.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":2848567,"digest":"sha256:34a0b840e608387d601c8a3f90f9b180ada573f2082e0a84ce982e0fa14c7451","download_count":1,"created_at":"2026-12-01T12:20:38Z","updated_at":"2026-12-01T12:20:39Z"},{"id":817302210,"node_id":"RA_kwDOJibVLc4wtwrC","name":"quivr-web.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":2935416,"digest":"sha256:2408c76662c14321831e34e8ec60b5707427a8791e68768f4e0821d166c53ddc","download_count":1,"created_at":"2026-12-01T12:20:39Z","updated_at":"2026-12-01T12:20:39Z"},{"id":817302230,"node_id":"RA_kwDOJibVLc4wtwrW","name":"quivr.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":116815,"digest":"sha256:53e7c72180dc6342ba57ab67e399d6a3cbefe90d37e26e922993f874a8feb2fe","download_count":1,"created_at":"2026-12-01T12:20:39Z","updated_at":"2026-12-01T12:20:39Z"}],"body":"## [2.15.1](https://github.com/The-Vibe-Company/quivr/compare/v2.15.0...v2.15.1) (2026-12-01)\n\n\n### Bug Fixes\n\n* **retrieval:** make visual_regions full keep whole-image segments ([#4233](https://github.com/The-Vibe-Company/quivr/issues/4233)) ([1c2308b](https://github.com/The-Vibe-Company/quivr/commit/1c2308b4597936cadf8ecdff431c626011f82988))\n\n\n### Performance Improvements\n\n* **postgres:** cut per-record cost and contention of bulk ingestion ([#4231](https://github.com/The-Vibe-Company/quivr/issues/4231)) ([81bdb74](https://github.com/The-Vibe-Company/quivr/commit/81bdb74fd56caa4d69d375bb1818b76d1ecff6bc))"}
+{"id":466529167,"author":{"login":"StanGirard","id":19614572,"node_id":"MDQ6VXNlcjE5NjE0NTcy","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOJibVLc4bzquP","tag_name":"v2.19.1","target_commitish":"9784aabdfcba32c76d83fea5d1c8353e3923e229","name":"v2.19.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-02T15:40:24Z","updated_at":"2026-12-02T16:07:21Z","published_at":"2026-12-02T15:40:46Z","assets":[{"id":823010932,"node_id":"RA_kwDOJibVLc4xDiZ0","name":"CHANGELOG.md","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/markdown; charset=utf-8","state":"uploaded","size":94365,"digest":"sha256:390a65502bceb56a38384c83f6677fb7fb36d10bcdbbe002cab2fe18d67b6254","download_count":2,"created_at":"2026-12-02T16:07:21Z","updated_at":"2026-12-02T16:07:21Z"},{"id":823010849,"node_id":"RA_kwDOJibVLc4xDiYh","name":"images.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":2906,"digest":"sha256:08f99535b2d5c890388154f30e3620ad43cfc425cb85a140ad24db45174af8c5","download_count":3,"created_at":"2026-12-02T16:07:19Z","updated_at":"2026-12-02T16:07:19Z"},{"id":823010252,"node_id":"RA_kwDOJibVLc4xDiPM","name":"quivr-compose-2.19.1.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":16994,"digest":"sha256:e4a74885718e1b7b4b32de751da2c9f7164fc09c2aa31cfd804c57d70ae9421b","download_count":2,"created_at":"2026-12-02T16:07:09Z","updated_at":"2026-12-02T16:07:09Z"},{"id":823010542,"node_id":"RA_kwDOJibVLc4xDiTu","name":"quivr-core.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":3228252,"digest":"sha256:a6905cc64b6ec8496d779e8719ca47d466c61efce292c38a9b7317c38ea38c27","download_count":2,"created_at":"2026-12-02T16:07:14Z","updated_at":"2026-12-02T16:07:15Z"},{"id":823010550,"node_id":"RA_kwDOJibVLc4xDiT2","name":"quivr-cpu-embeddings.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":2783053,"digest":"sha256:88f7219935b5dca6d57d78a9f6fc5b59ee6e1c71e685413ac6ed336afcfda2c2","download_count":2,"created_at":"2026-12-02T16:07:14Z","updated_at":"2026-12-02T16:07:15Z"},{"id":823010552,"node_id":"RA_kwDOJibVLc4xDiT4","name":"quivr-plugin-alerts.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":2762705,"digest":"sha256:66e0180e3d338c7831e671d91da40fc0000f3ddff2047b352d64d9187eda924b","download_count":2,"created_at":"2026-12-02T16:07:14Z","updated_at":"2026-12-02T16:07:15Z"},{"id":823010541,"node_id":"RA_kwDOJibVLc4xDiTt","name":"quivr-plugin-connector.m365_mail.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":27495,"digest":"sha256:f10c56031fade702c08be8102a859dc53a0c71bb484dfb534d24ed141bf93598","download_count":2,"created_at":"2026-12-02T16:07:14Z","updated_at":"2026-12-02T16:07:15Z"},{"id":823010553,"node_id":"RA_kwDOJibVLc4xDiT5","name":"quivr-plugin-connector.object_storage_archive.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":49019,"digest":"sha256:2b2551065d1daf0b1f5156aed6f739b02df83a606ed231c6b24eb3e17e6c7ae9","download_count":2,"created_at":"2026-12-02T16:07:14Z","updated_at":"2026-12-02T16:07:15Z"},{"id":823010594,"node_id":"RA_kwDOJibVLc4xDiUi","name":"quivr-plugin-connector.object_storage_prefix.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":48947,"digest":"sha256:007fbca2a3999d23f60ec8b4e4e0ab3a91b58c6c90c0a36394ac4751d7eb43ee","download_count":2,"created_at":"2026-12-02T16:07:15Z","updated_at":"2026-12-02T16:07:15Z"},{"id":823010597,"node_id":"RA_kwDOJibVLc4xDiUl","name":"quivr-plugin-connector.rss.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":29563,"digest":"sha256:9784520e40555cdd699abf9ac1d767ffafaf5ff69ec0f01af653e9ec5bb48779","download_count":2,"created_at":"2026-12-02T16:07:15Z","updated_at":"2026-12-02T16:07:15Z"},{"id":823010598,"node_id":"RA_kwDOJibVLc4xDiUm","name":"quivr-plugin-connector.x_list.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":25731,"digest":"sha256:d958edc5741408c2f823e6fb97a4fc6104891aaa95954edaa0cc5ee71798cfac","download_count":2,"created_at":"2026-12-02T16:07:15Z","updated_at":"2026-12-02T16:07:16Z"},{"id":823010599,"node_id":"RA_kwDOJibVLc4xDiUn","name":"quivr-plugin-core.ingest.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":2705487,"digest":"sha256:054466e36d7acf8f5e5a19ffa3c463e1e4b593ad1d5321f1f0e7046c064905b0","download_count":2,"created_at":"2026-12-02T16:07:15Z","updated_at":"2026-12-02T16:07:16Z"},{"id":823010604,"node_id":"RA_kwDOJibVLc4xDiUs","name":"quivr-plugin-core.retrieve.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":25867,"digest":"sha256:0417717feb77d5617e6ac5b93673fed959f7e785f48d18f64a68871f8616458b","download_count":2,"created_at":"2026-12-02T16:07:15Z","updated_at":"2026-12-02T16:07:16Z"},{"id":823010621,"node_id":"RA_kwDOJibVLc4xDiU9","name":"quivr-plugin-crossmodal.image.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":26011,"digest":"sha256:4587bc344f1210e4a1bf9a3b6f9d81a20534915e51d25baf779ccce41c036a16","download_count":2,"created_at":"2026-12-02T16:07:16Z","updated_at":"2026-12-02T16:07:16Z"},{"id":823010636,"node_id":"RA_kwDOJibVLc4xDiVM","name":"quivr-plugin-http.rerank.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":25771,"digest":"sha256:29a11035316ece30bc1180915eb6a7173bad847f4f37f06e110965dab16dac15","download_count":2,"created_at":"2026-12-02T16:07:16Z","updated_at":"2026-12-02T16:07:16Z"},{"id":823010638,"node_id":"RA_kwDOJibVLc4xDiVO","name":"quivr-plugin-image-metadata.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":27416,"digest":"sha256:e5699c119bed8240437a04be6782f34a3fbfd150178917de139d0a4dba47bba9","download_count":2,"created_at":"2026-12-02T16:07:16Z","updated_at":"2026-12-02T16:07:16Z"},{"id":823010644,"node_id":"RA_kwDOJibVLc4xDiVU","name":"quivr-plugin-jev.rerank.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":2847085,"digest":"sha256:3b9c5fdb2bf7631d7ee26ef9c430fd30f6eccdaa91b5a8b45fc3180a4f9aed91","download_count":2,"created_at":"2026-12-02T16:07:16Z","updated_at":"2026-12-02T16:07:17Z"},{"id":823010667,"node_id":"RA_kwDOJibVLc4xDiVr","name":"quivr-plugin-multimodal.embed.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":2707697,"digest":"sha256:6c492738a26596b2060479fb492fd9af51e5d1ba37f2258fe4290026319425f6","download_count":2,"created_at":"2026-12-02T16:07:16Z","updated_at":"2026-12-02T16:07:17Z"},{"id":823010671,"node_id":"RA_kwDOJibVLc4xDiVv","name":"quivr-plugin-newsml-g2.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":2771013,"digest":"sha256:d22c9ddd665103ce6e69fe8a85e093f66998cb7adcc80cfeb4908d721f4101a2","download_count":2,"created_at":"2026-12-02T16:07:16Z","updated_at":"2026-12-02T16:07:17Z"},{"id":823010677,"node_id":"RA_kwDOJibVLc4xDiV1","name":"quivr-plugin-newsroom.retrieve.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":26059,"digest":"sha256:0e7a4482e939c7bc90c8ca20582758d1dfbb2af2d0ff50fe09a2689da00513d9","download_count":2,"created_at":"2026-12-02T16:07:17Z","updated_at":"2026-12-02T16:07:17Z"},{"id":823010701,"node_id":"RA_kwDOJibVLc4xDiWN","name":"quivr-plugin-pdf-text.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":2784104,"digest":"sha256:494aeb99b90fbf534294626b226b8153c5bf0625927ed7f901284283b14963b2","download_count":2,"created_at":"2026-12-02T16:07:17Z","updated_at":"2026-12-02T16:07:18Z"},{"id":823010706,"node_id":"RA_kwDOJibVLc4xDiWS","name":"quivr-plugin-push-source.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":2763242,"digest":"sha256:037252ee6d8d2183f4b284823f6f94026fc4c3720540bdb7bbe5c4d2d9a912de","download_count":2,"created_at":"2026-12-02T16:07:17Z","updated_at":"2026-12-02T16:07:18Z"},{"id":823010723,"node_id":"RA_kwDOJibVLc4xDiWj","name":"quivr-postgres.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":762217,"digest":"sha256:8e26b8723427efdb07fe37848791868d130dd82418f0d23b2d90564ad1f4bc68","download_count":2,"created_at":"2026-12-02T16:07:17Z","updated_at":"2026-12-02T16:07:18Z"},{"id":823010719,"node_id":"RA_kwDOJibVLc4xDiWf","name":"quivr-seaweed.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":538254,"digest":"sha256:7c96377c5cdffe29c0ccd91c7d5437345413b9628f38894cc9973e49585ab089","download_count":2,"created_at":"2026-12-02T16:07:17Z","updated_at":"2026-12-02T16:07:18Z"},{"id":823010754,"node_id":"RA_kwDOJibVLc4xDiXC","name":"quivr-tei.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":2848567,"digest":"sha256:781cb5cf3879d3eb0f0243d60d7962a123429550c8523d9fc4b3ba3adf0e4e29","download_count":2,"created_at":"2026-12-02T16:07:17Z","updated_at":"2026-12-02T16:07:18Z"},{"id":823010783,"node_id":"RA_kwDOJibVLc4xDiXf","name":"quivr-web.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":2935416,"digest":"sha256:f71dc4394c4492367fff1add83f99ab62d5399c1ff29b4c350c10e7621b6361e","download_count":2,"created_at":"2026-12-02T16:07:18Z","updated_at":"2026-12-02T16:07:18Z"},{"id":823010779,"node_id":"RA_kwDOJibVLc4xDiXb","name":"quivr.spdx.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":132402,"digest":"sha256:18f89dcf4ea979218f7dbd3a507cb29ad5557739b4fb7b4413a4e0649ad4274e","download_count":2,"created_at":"2026-12-02T16:07:18Z","updated_at":"2026-12-02T16:07:18Z"}],"body":"## [2.19.1](https://github.com/The-Vibe-Company/quivr/compare/v2.19.0...v2.19.1) (2026-12-02)\n\n\n### Performance Improvements\n\n* **modal:** schedule search calls before ingestion batches on the shared GPU ([#4276](https://github.com/The-Vibe-Company/quivr/issues/4276)) ([12d6d51](https://github.com/The-Vibe-Company/quivr/commit/12d6d514b13c8b1f1ff0163d7cf165a44c4eb2df))\n\n---\nThis PR was generated with [Release Please](https://github.com/googleapis/release-please). See [documentation](https://github.com/googleapis/release-please#release-please).\n\n<!-- This is an auto-generated description by cubic. -->"}
