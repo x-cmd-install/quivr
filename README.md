@@ -14,14 +14,14 @@ x install quivr
 
 ## Code insight
 
-Total: **664,852** lines of code across **2566** files in the top 5 languages.
+Total: **683,781** lines of code across **2612** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 383,371 | 34,114 | 28,678 | 1389 |
-| Python | 98,719 | 2,489 | 12,064 | 416 |
-| Json | 71,807 | 0 | 3 | 553 |
-| JavaScript | 33,012 | 2,070 | 1,647 | 77 |
+| Go | 386,252 | 34,467 | 28,882 | 1401 |
+| Python | 99,147 | 2,494 | 12,121 | 418 |
+| Json | 74,142 | 0 | 3 | 554 |
+| JavaScript | 37,802 | 2,516 | 1,977 | 108 |
 | Yaml | 25,625 | 214 | 9 | 131 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **664,852** lines of code across **2566** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.29.1` (2026-12-10)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-11
 - **Assets in release**: 28
 
 ## Popularity
 
-- **Stars**: 39,685 · **Forks**: 3,722 · **Open issues**: 1,554 · **Contributors**: 116
+- **Stars**: 39,688 · **Forks**: 3,722 · **Open issues**: 1,554 · **Contributors**: 116
 
 ## Totals (cumulative)
 
-- **Releases**: 428 · **Merged PRs**: 2787 · **Open PRs**: 11 · **Closed issues**: 1541 · **Open issues**: 13 · **Commits**: 3605
+- **Releases**: 428 · **Merged PRs**: 2812 · **Open PRs**: 14 · **Closed issues**: 1541 · **Open issues**: 13 · **Commits**: 3630
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 64 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 68 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-11 | 74 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-13 | 74 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-15 | 74 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-20 | 79 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-11 | 64 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-12 | 68 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-12 | 74 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-14 | 74 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-16 | 74 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-21 | 79 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for quivr lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:11:44Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T14:47:02Z._
