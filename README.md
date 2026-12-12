@@ -14,14 +14,14 @@ x install quivr
 
 ## Code insight
 
-Total: **683,781** lines of code across **2612** files in the top 5 languages.
+Total: **683,963** lines of code across **2612** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Go | 386,252 | 34,467 | 28,882 | 1401 |
 | Python | 99,147 | 2,494 | 12,121 | 418 |
 | Json | 74,142 | 0 | 3 | 554 |
-| JavaScript | 37,802 | 2,516 | 1,977 | 108 |
+| JavaScript | 37,839 | 2,522 | 1,980 | 108 |
 | Yaml | 25,625 | 214 | 9 | 131 |
 
 ## Source
@@ -38,22 +38,22 @@ Total: **683,781** lines of code across **2612** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 39,688 · **Forks**: 3,722 · **Open issues**: 1,554 · **Contributors**: 116
+- **Stars**: 39,691 · **Forks**: 3,723 · **Open issues**: 1,554 · **Contributors**: 116
 
 ## Totals (cumulative)
 
-- **Releases**: 428 · **Merged PRs**: 2812 · **Open PRs**: 14 · **Closed issues**: 1541 · **Open issues**: 13 · **Commits**: 3630
+- **Releases**: 428 · **Merged PRs**: 2814 · **Open PRs**: 13 · **Closed issues**: 1541 · **Open issues**: 13 · **Commits**: 3632
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 64 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-12 | 68 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-12 | 74 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-14 | 74 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-16 | 74 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-21 | 79 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-12 | 64 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-13 | 68 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-13 | 74 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-15 | 74 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-17 | 74 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-22 | 79 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for quivr lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T14:47:02Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:35:09Z._
