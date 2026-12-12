@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3033,
       "digest": "sha256:6e7b1b55a87b9a43e312b965047607981257dccba5a79f929483a4f95676b4ea",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-10T13:33:57Z",
       "updated_at": "2026-12-10T13:33:57Z",
       "browser_download_url": "https://github.com/The-Vibe-Company/quivr/releases/download/v2.29.1/images.txt"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3152713,
       "digest": "sha256:8cbbe576d07c60a8255b14e4c1005be4ba305d7443edf1876a0759de814e6c77",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-10T13:33:52Z",
       "updated_at": "2026-12-10T13:33:52Z",
       "browser_download_url": "https://github.com/The-Vibe-Company/quivr/releases/download/v2.29.1/quivr-core.spdx.json"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2725226,
       "digest": "sha256:dbac121d0e821db922d89ac1bc1729f86eb7bc31da6d620f673a176ffa857293",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-10T13:33:52Z",
       "updated_at": "2026-12-10T13:33:52Z",
       "browser_download_url": "https://github.com/The-Vibe-Company/quivr/releases/download/v2.29.1/quivr-cpu-embeddings.spdx.json"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 2762705,
       "digest": "sha256:94b114fc7484f736d31d3ec078ae85ee10708ec2fbcda9c08f91fbec90d54362",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-10T13:33:52Z",
       "updated_at": "2026-12-10T13:33:52Z",
       "browser_download_url": "https://github.com/The-Vibe-Company/quivr/releases/download/v2.29.1/quivr-plugin-alerts.spdx.json"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 26011,
       "digest": "sha256:7055baf600dd7f795ceaa6842165e09f491ca792352af33368172a8eb02235ff",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-10T13:33:53Z",
       "updated_at": "2026-12-10T13:33:53Z",
       "browser_download_url": "https://github.com/The-Vibe-Company/quivr/releases/download/v2.29.1/quivr-plugin-audio-transcribe.spdx.json"
