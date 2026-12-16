@@ -38,7 +38,7 @@ Total: **686,471** lines of code across **2694** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 39,698 · **Forks**: 3,724 · **Open issues**: 1,554 · **Contributors**: 116
+- **Stars**: 39,699 · **Forks**: 3,725 · **Open issues**: 1,554 · **Contributors**: 116
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **686,471** lines of code across **2694** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 64 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-16 | 67 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-16 | 74 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-18 | 74 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-20 | 74 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-25 | 79 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-16 | 64 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-17 | 67 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-17 | 74 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-19 | 74 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-21 | 74 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-26 | 79 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for quivr lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:21:42Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T11:39:05Z._
