@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3033,
       "digest": "sha256:6e7b1b55a87b9a43e312b965047607981257dccba5a79f929483a4f95676b4ea",
-      "download_count": 48,
+      "download_count": 49,
       "created_at": "2026-12-10T13:33:57Z",
       "updated_at": "2026-12-10T13:33:57Z",
       "browser_download_url": "https://github.com/The-Vibe-Company/quivr/releases/download/v2.29.1/images.txt"
