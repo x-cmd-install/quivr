@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3033,
       "digest": "sha256:6e7b1b55a87b9a43e312b965047607981257dccba5a79f929483a4f95676b4ea",
-      "download_count": 49,
+      "download_count": 50,
       "created_at": "2026-12-10T13:33:57Z",
       "updated_at": "2026-12-10T13:33:57Z",
       "browser_download_url": "https://github.com/The-Vibe-Company/quivr/releases/download/v2.29.1/images.txt"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 17373,
       "digest": "sha256:b08357817583f73fb5a02f9e0ddd9971cd05dbc10b07886442be7f7a82b5236b",
-      "download_count": 24,
+      "download_count": 25,
       "created_at": "2026-12-10T13:33:46Z",
       "updated_at": "2026-12-10T13:33:47Z",
       "browser_download_url": "https://github.com/The-Vibe-Company/quivr/releases/download/v2.29.1/quivr-compose-2.29.1.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 2707697,
       "digest": "sha256:b20ccb34969067ba55a0e9998b26b16cfef3701d480fd401afc620672d6baaab",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-10T13:33:54Z",
       "updated_at": "2026-12-10T13:33:55Z",
       "browser_download_url": "https://github.com/The-Vibe-Company/quivr/releases/download/v2.29.1/quivr-plugin-multimodal.embed.spdx.json"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 26059,
       "digest": "sha256:7716001d8c87939b6bf6ca2cb41b8c8ee7ec781ac3c5a66557a8b8d38514a72f",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-10T13:33:54Z",
       "updated_at": "2026-12-10T13:33:54Z",
       "browser_download_url": "https://github.com/The-Vibe-Company/quivr/releases/download/v2.29.1/quivr-plugin-newsroom.retrieve.spdx.json"
